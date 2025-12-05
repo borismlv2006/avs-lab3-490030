@@ -1,2 +1,5 @@
+HEAD
 сон 2
 dream
+сон 3
+0a0f638 (add todo.txt 3)
