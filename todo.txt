@@ -8,4 +8,7 @@ dream
 сон 4
 081dadf (add todo.txt 4)
 сон 5
+HEAD
 ad13460 (add todo.txt 5)
+dream
+193d612 (added 'dream')
