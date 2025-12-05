@@ -1,0 +1,24 @@
+*   10d7132 Merge branch 'hf_tests' into release
+|\  
+| * d663e5d saved diff of last 2 commits
+| * ff173d6 added 'dream'
+| * 72b76d1 add todo.txt 5
+| * a530b33 add todo.txt 4
+| * 2c820ce add todo.txt 3
+* |   2f6f213 Merge branch 'feature2'
+|\ \  
+| * | 486839b feature2 change
+* | |   a824989 Merge branch 'feature1'
+|\ \ \  
+| |_|/  
+|/| |   
+| * | f767bbe feature1 change
+| |/  
+| * ad13460 add todo.txt 5
+| * 081dadf add todo.txt 4
+| * 0a0f638 add todo.txt 3
+* | e7dca5b Added 'dream' after rollback to the 3rd commit
+|/  
+* aad5adf add todo.txt 2
+* 7d8c229 add todo.txt 1
+* d769fcb init
